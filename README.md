@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-CDB4DB?style=for-the-badge&logo=linkedin&logoColor=4A3F6B" alt="LinkedIn"></a>
-  <a href="mailto:SEU-EMAIL@exemplo.com"><img src="https://img.shields.io/badge/E--mail-FFC8DD?style=for-the-badge&logo=gmail&logoColor=4A3F6B" alt="E-mail"></a>
+  <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-5A2336?style=for-the-badge&logo=linkedin&logoColor=F6ECD9" alt="LinkedIn"></a>
+  <a href="mailto:SEU-EMAIL@exemplo.com"><img src="https://img.shields.io/badge/E--mail-8C9A5B?style=for-the-badge&logo=gmail&logoColor=2B1119" alt="E-mail"></a>
 </p>
 
 ---
